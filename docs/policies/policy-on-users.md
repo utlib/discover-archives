@@ -52,7 +52,7 @@ A taxonomy is a grouping of controlled-vocabulary terms used to generate value l
 * Editors only have Read permissions
 
 {: .note }
-> Before editing a taxonomy, administrators must seek the approval of DASC – *policy forthcoming*
+> Before editing a taxonomy, administrators must [seek the approval of DASC](https://utlib.github.io/discover-archives/policies/policy-changes-to-taxonomy).
 
 ## Documentation
 
